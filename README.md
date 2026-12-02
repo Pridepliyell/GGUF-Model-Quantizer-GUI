@@ -27,4 +27,4 @@ Whether you are looking to run Large Language Models (LLMs) locally on consumer 
 Ready to start quantizing your models? Head over to the releases page to download the latest version for Windows:
 
 👉 **[Download GGUF-Model-Quantizer-GUI from Releases](../../releases)**
-                                     
+                                      
